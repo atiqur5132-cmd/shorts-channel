@@ -1,0 +1,187 @@
+{
+ "slug": "19-stock-buybacks",
+ "title": "Why Companies Buy Their Own Stock 🍕 #shorts",
+ "description": "In 2024, S&P 500 companies spent a record $942.5 billion buying back their own shares. Here's how a buyback works, explained with a pizza. Education, not financial advice.\nSource: S&P Dow Jones Indices, S&P 500 Q4 2024 buybacks release (Mar 19, 2025); Apple share count about 25.2B (2013, split-adjusted) vs about 15.4B (FY2024), down about 40%, Apple 10-K filings via Macrotrends and The Motley Fool; SEC Rule 10b-18 (1982) safe harbor, SEC Release 34-19244.",
+ "tags": [
+  "stock buybacks",
+  "share buyback",
+  "how the stock market works",
+  "apple stock",
+  "s&p 500",
+  "investing basics",
+  "money facts",
+  "earnings per share",
+  "personal finance"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "Companies spend nearly a trillion dollars a year buying their own stock. Why?",
+  "In twenty twenty-four, S and P five hundred companies spent a record nine hundred forty-two billion on buybacks.",
+  "Picture a pizza cut into ten slices. You own one.",
+  "The company buys two slices and throws them away. Your slice is now a bigger share.",
+  "Apple has about forty percent fewer shares than in twenty thirteen.",
+  "Same profit, fewer shares. Each share earns more.",
+  "Before nineteen eighty-two, big buybacks risked market manipulation charges.",
+  "But buybacks aren't magic. They only help when the price is right."
+ ],
+ "captions": {
+  "green": [
+   "bigger",
+   "earns",
+   "more",
+   "right"
+  ],
+  "gold": [
+   "companies",
+   "trillion",
+   "record",
+   "billion",
+   "buybacks",
+   "pizza",
+   "slices",
+   "apple",
+   "share",
+   "profit",
+   "price"
+  ],
+  "red": [
+   "fewer",
+   "away",
+   "manipulation",
+   "charges",
+   "magic",
+   "risked"
+  ],
+  "fix": [
+   "S P 500=S&P 500",
+   "thrown=throw",
+   "buybac=buybacks",
+   "buybacen=buybacks aren't"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "Companies",
+   "img": "nyse-flags",
+   "alt": "The New York Stock Exchange with flags",
+   "kicker": "Nearly [y]$1 trillion[/y] a year",
+   "headline": "Buying their\n[y]own stock.[/y]",
+   "dark": true,
+   "stamp": {
+    "text": "Buybacks",
+    "color": "y",
+    "cue": "Why"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "In",
+   "fill": "gold-bars",
+   "kicker": "S&P 500 buybacks, 2024",
+   "from": 0,
+   "to": 942.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "land": "billion",
+   "label": "a [y]record[/y] year",
+   "source": "Source: S&P Dow Jones Indices",
+   "size": 410
+  },
+  {
+   "type": "card",
+   "cue": "Picture",
+   "img": "pizza",
+   "alt": "A pizza cut into slices",
+   "kicker": "Picture a pizza",
+   "headline": "10 slices.\nYou own [g]1[/g]."
+  },
+  {
+   "type": "paper",
+   "cue": "company",
+   "fill": "office-worker",
+   "title": "AFTER THE BUYBACK",
+   "rows": [
+    [
+     "Slices before",
+     "10"
+    ],
+    [
+     "Bought back",
+     "-2"
+    ],
+    [
+     "Slices left",
+     "8"
+    ],
+    [
+     "Your share",
+     "10% > 12.5%"
+    ]
+   ],
+   "minus": [
+    1
+   ],
+   "stamp": {
+    "text": "Bigger slice",
+    "color": "g",
+    "cue": "bigger"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "Apple",
+   "img": "apple-store",
+   "alt": "An Apple Store building",
+   "kicker": "Apple vs 2013",
+   "headline": "About [r]40%[/r]\nfewer shares",
+   "dark": true
+  },
+  {
+   "type": "chart",
+   "cue": "Same",
+   "fill": "screens",
+   "kicker": "Same profit, fewer shares",
+   "up": "PER SHARE",
+   "flat": "TOTAL PROFIT"
+  },
+  {
+   "type": "paper",
+   "cue": "Before",
+   "fill": "vault",
+   "title": "BEFORE 1982",
+   "rows": [
+    [
+     "Big buybacks",
+     "risky"
+    ],
+    [
+     "Possible charge",
+     "manipulation"
+    ],
+    [
+     "1982 fix",
+     "SEC Rule 10b-18"
+    ]
+   ],
+   "minus": [
+    1
+   ]
+  },
+  {
+   "type": "photo",
+   "cue": "but",
+   "img": "cash-stacks",
+   "alt": "Stacks of dollar bills",
+   "kicker": "Buybacks aren't magic",
+   "headline": "Only at the\n[g]right price.[/g]",
+   "dark": true,
+   "stamp": {
+    "text": "Price matters",
+    "color": "y",
+    "cue": "price"
+   }
+  }
+ ]
+}
