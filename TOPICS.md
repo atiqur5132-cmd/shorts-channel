@@ -23,13 +23,13 @@
 - 16 | 2026-11-25 | The credit card minimum payment trap | shorts/16-minimum-payment (rendered 2026-11-27, waiting for owner OK)
 - 17 | 2026-11-27 | The latte factor: $5 a day over 30 years | shorts/17-latte-factor (waiting for owner OK)
 - 18 | 2026-11-27 | Why banks pay 0.38% and charge 22% (the spread) | shorts/18-bank-spread (waiting for owner OK)
+- 19 | 2026-11-29 | Stock buybacks explained with a pizza | shorts/19-stock-buybacks (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - Why lottery winners go broke (studies vs myths; check the sources carefully)
 - How credit cards make money from people who "never pay interest" (interchange fees)
 - How Apple's cash pile compares to countries' GDP
 - The real cost of minimum payments on a credit card
-- Stock buybacks explained in 40 seconds
 - What a "basis point" costs you on a mortgage
 - Why your paycheck feels smaller every year (bracket creep vs inflation)
 - Why "rich dad" buys assets and "poor dad" buys liabilities (assets vs liabilities)
