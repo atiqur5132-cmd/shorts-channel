@@ -1,0 +1,125 @@
+{
+ "slug": "20-market-timing",
+ "title": "The Worst Market Timer Still Won 📉 #shorts",
+ "description": "Charles Schwab gave hypothetical investors $2,000 a year for 20 years (2005-2024). The one who bought at every yearly peak still ended with about $151K. The one who waited in cash: about $47K. Education, not financial advice. Past results don't guarantee future returns.\nSource: Charles Schwab, \"Does Market Timing Work?\" and \"Stay Invested\" (schwab.com/learn), 20 years ending 2024; GOBankingRates, \"Does Timing the Market Actually Work? Charles Schwab Weighs In\" (Aug 2025). Hypothetical, before fees and taxes.",
+ "tags": [
+  "market timing",
+  "time in the market",
+  "investing for beginners",
+  "s&p 500",
+  "charles schwab",
+  "dollar cost averaging",
+  "money facts",
+  "personal finance",
+  "start investing"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "The worst market timer still crushed the person who waited.",
+  "Schwab tested investors who got two thousand dollars a year for twenty years.",
+  "Peter bought at the lowest point every year. Perfect timing: one hundred eighty-six thousand.",
+  "Ashley just invested on day one, every year. One hundred seventy thousand.",
+  "Rosie bought at the peak every single year. Worst luck. Still, one hundred fifty-one thousand.",
+  "And Larry? He sat in cash, waiting for the right moment. Forty-seven thousand.",
+  "Perfect timing only won by about fifteen thousand.",
+  "The real loser wasn't the bad timer. It was the one who never started."
+ ],
+ "captions": {
+  "green": ["crushed", "invested", "still", "started"],
+  "gold": ["schwab", "peter", "perfect", "ashley", "rosie", "thousand", "dollars", "timing", "timer"],
+  "red": ["worst", "waited", "peak", "larry", "cash", "waiting", "loser", "never"],
+  "fix": ["timers=timer"]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "The",
+   "img": "nyse-flags",
+   "alt": "The New York Stock Exchange with flags",
+   "kicker": "The worst market timer",
+   "headline": "Still [g]won.[/g]",
+   "hsize": 300,
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Schwab",
+   "img": "trading-laptop",
+   "alt": "A laptop showing a stock chart",
+   "kicker": "Schwab's test, 20 years",
+   "headline": "[y]$2,000[/y]\nevery year"
+  },
+  {
+   "type": "bignum",
+   "cue": "Peter",
+   "fill": "gold-bars",
+   "kicker": "Peter: [g]perfect[/g] timing",
+   "from": 0,
+   "to": 186,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "K",
+   "land": "timing",
+   "label": "bought every yearly [g]low[/g]",
+   "source": "Source: Charles Schwab, 2005-2024"
+  },
+  {
+   "type": "photo",
+   "cue": "Ashley",
+   "img": "cash-stacks",
+   "alt": "Stacks of dollar bills",
+   "kicker": "Ashley: day one",
+   "counter": {"from": 0, "to": 170, "prefix": "$", "suffix": "K", "cue": "invested", "color": "g"},
+   "dark": true
+  },
+  {
+   "type": "paper",
+   "cue": "Rosie",
+   "fill": "vault",
+   "title": "ROSIE: WORST TIMING",
+   "rows": [
+    ["Bought at", "every peak"],
+    ["Put in", "$40,000"],
+    ["Ended with", "$151,343"]
+   ],
+   "minus": [0],
+   "stamp": {"text": "Still won", "color": "g", "cue": "Still"}
+  },
+  {
+   "type": "title",
+   "cue": "And",
+   "img": "skyline-night",
+   "alt": "Office towers at night",
+   "word": "Larry?",
+   "color": "r",
+   "size": 340
+  },
+  {
+   "type": "photo",
+   "cue": "He",
+   "img": "hourglass",
+   "alt": "An hourglass on a wooden table",
+   "kicker": "Larry: waited in cash",
+   "counter": {"from": 0, "to": 47, "prefix": "$", "suffix": "K", "cue": "moment", "color": "r"},
+   "stamp": {"text": "Waited", "color": "r", "cue": "waiting"},
+   "dark": true
+  },
+  {
+   "type": "chart",
+   "cue": "Perfect",
+   "fill": "screens",
+   "kicker": "Perfect timing: only +$15K",
+   "up": "INVESTED",
+   "flat": "WAITED IN CASH"
+  },
+  {
+   "type": "photo",
+   "cue": "The",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "The real loser?",
+   "headline": "The one who\n[r]never started.[/r]",
+   "dark": true
+  }
+ ]
+}
