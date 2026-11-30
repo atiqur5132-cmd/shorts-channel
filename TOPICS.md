@@ -24,6 +24,7 @@
 - 17 | 2026-11-27 | The latte factor: $5 a day over 30 years | shorts/17-latte-factor (waiting for owner OK)
 - 18 | 2026-11-27 | Why banks pay 0.38% and charge 22% (the spread) | shorts/18-bank-spread (waiting for owner OK)
 - 19 | 2026-11-29 | Stock buybacks explained with a pizza | shorts/19-stock-buybacks (waiting for owner OK)
+- 20 | 2026-11-30 | Market timing: even the worst timer beat waiting in cash (Schwab study) | shorts/20-market-timing (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - Why lottery winners go broke (studies vs myths; check the sources carefully)
@@ -33,7 +34,6 @@
 - What a "basis point" costs you on a mortgage
 - Why your paycheck feels smaller every year (bracket creep vs inflation)
 - Why "rich dad" buys assets and "poor dad" buys liabilities (assets vs liabilities)
-- Dollar-cost averaging vs timing the market
 - The richest family in history: Rothschild myths vs facts
 - Why Switzerland's banks are famous (bank secrecy, then and now)
 - Swiss watch, not a Rolex: luxury brand markups
