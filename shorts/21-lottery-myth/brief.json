@@ -1,0 +1,164 @@
+{
+ "slug": "21-lottery-myth",
+ "title": "\"70% of Lottery Winners Go Broke\" Is Fake 🎟️ #shorts",
+ "description": "The famous \"70% of lottery winners go broke\" stat has no research behind it: NEFE said so in 2018. A real study of almost 35,000 Florida lottery winners found big winners ($50K-$150K) went bankrupt just as often as small winners within five years; the money only delayed it. Education only, not financial advice.\nSource: NEFE, \"Research Statistic on Financial Windfalls and Bankruptcy\" (Jan 2018); Hankins, Hoekstra & Skiba, \"The Ticket to Easy Street?\", Review of Economics and Statistics (2011); Vanderbilt University research news (July 2009).",
+ "tags": [
+  "lottery winners",
+  "lottery myth",
+  "money myths",
+  "financial windfall",
+  "bankruptcy",
+  "personal finance",
+  "money facts",
+  "money habits"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "You've heard seventy percent of lottery winners go broke. That number is fake.",
+  "It's usually pinned on a respected finance foundation.",
+  "But in twenty eighteen, they said they have no research behind it. Someone just said it at a meeting in two thousand one.",
+  "So what really happens?",
+  "Economists tracked almost thirty-five thousand Florida lottery winners.",
+  "People who won fifty to one hundred fifty thousand dollars went bankrupt less at first.",
+  "But within five years, they went bankrupt just as often as people who won under ten thousand.",
+  "The money didn't fix their problems. It only delayed them.",
+  "A windfall can't fix your habits. Only a plan can."
+ ],
+ "captions": {
+  "green": [
+   "plan",
+   "habits",
+   "less"
+  ],
+  "gold": [
+   "lottery",
+   "winners",
+   "foundation",
+   "economists",
+   "florida",
+   "thousand",
+   "dollars",
+   "research",
+   "windfall"
+  ],
+  "red": [
+   "fake",
+   "broke",
+   "bankrupt",
+   "delayed",
+   "problems",
+   "often"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "You've",
+   "img": "lottery-stand",
+   "alt": "A lottery ticket stand in a shop",
+   "kicker": "\"70% of lottery winners go broke\"",
+   "headline": "[r]Fake.[/r]",
+   "hsize": 320,
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "It's",
+   "img": "lotto-slip",
+   "alt": "A lottery slip and a pen",
+   "kicker": "Usually credited to",
+   "headline": "A finance\n[y]foundation[/y]"
+  },
+  {
+   "type": "paper",
+   "cue": "But",
+   "fill": "office-worker",
+   "title": "WHAT THEY SAID IN 2018",
+   "rows": [
+    [
+     "Research behind 70%",
+     "None"
+    ],
+    [
+     "Where it came from",
+     "a 2001 meeting"
+    ],
+    [
+     "Verified?",
+     "No"
+    ]
+   ],
+   "minus": [
+    0,
+    2
+   ],
+   "stamp": {
+    "text": "Unverified",
+    "color": "r",
+    "cue": "meeting"
+   }
+  },
+  {
+   "type": "title",
+   "cue": "So",
+   "img": "skyline-night",
+   "alt": "Office towers at night",
+   "word": "The truth?",
+   "color": "y",
+   "size": 300
+  },
+  {
+   "type": "bignum",
+   "cue": "Economists",
+   "fill": "gold-bars",
+   "kicker": "Lottery winners tracked",
+   "from": 0,
+   "to": 35,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "K",
+   "land": "Florida",
+   "label": "in [y]Florida[/y], 1993-2002",
+   "source": "Source: Hankins, Hoekstra & Skiba, 2011"
+  },
+  {
+   "type": "photo",
+   "cue": "People",
+   "img": "cash-stacks",
+   "alt": "Stacks of dollar bills",
+   "kicker": "Won $50K to $150K",
+   "headline": "Fewer bankruptcies\n[g]at first[/g]",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "But",
+   "img": "vault",
+   "alt": "A bank vault door",
+   "kicker": "Within 5 years",
+   "headline": "Bankrupt\n[r]just as often[/r]",
+   "stamp": {
+    "text": "Same as small winners",
+    "color": "r",
+    "cue": "often"
+   }
+  },
+  {
+   "type": "chart",
+   "cue": "The",
+   "fill": "screens",
+   "kicker": "Money only delayed it",
+   "up": "PROBLEMS",
+   "flat": "WINDFALL"
+  },
+  {
+   "type": "photo",
+   "cue": "A",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "A windfall can't fix habits",
+   "headline": "Only a\n[g]plan[/g] can.",
+   "dark": true
+  }
+ ]
+}
