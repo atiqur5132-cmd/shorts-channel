@@ -25,9 +25,9 @@
 - 18 | 2026-11-27 | Why banks pay 0.38% and charge 22% (the spread) | shorts/18-bank-spread (waiting for owner OK)
 - 19 | 2026-11-29 | Stock buybacks explained with a pizza | shorts/19-stock-buybacks (waiting for owner OK)
 - 20 | 2026-11-30 | Market timing: even the worst timer beat waiting in cash (Schwab study) | shorts/20-market-timing (waiting for owner OK)
+- 21 | 2026-12-01 | "70% of lottery winners go broke" is a myth (NEFE, Florida study) | shorts/21-lottery-myth (waiting for owner OK)
 
 ## Backlog (verify every number before use)
-- Why lottery winners go broke (studies vs myths; check the sources carefully)
 - How credit cards make money from people who "never pay interest" (interchange fees)
 - How Apple's cash pile compares to countries' GDP
 - The real cost of minimum payments on a credit card
