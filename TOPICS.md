@@ -26,6 +26,7 @@
 - 19 | 2026-11-29 | Stock buybacks explained with a pizza | shorts/19-stock-buybacks (waiting for owner OK)
 - 20 | 2026-11-30 | Market timing: even the worst timer beat waiting in cash (Schwab study) | shorts/20-market-timing (waiting for owner OK)
 - 21 | 2026-12-01 | "70% of lottery winners go broke" is a myth (NEFE, Florida study) | shorts/21-lottery-myth (waiting for owner OK)
+- 22 | 2026-12-05 | Gold beat cash but not stocks (1928-2025, NYU Damodaran data) | shorts/22-gold-vs-stocks (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - How credit cards make money from people who "never pay interest" (interchange fees)
@@ -37,6 +38,5 @@
 - The richest family in history: Rothschild myths vs facts
 - Why Switzerland's banks are famous (bank secrecy, then and now)
 - Swiss watch, not a Rolex: luxury brand markups
-- Why gold has beaten cash, but not stocks, over 50 years
 - The "Cantillon effect": who gets new money first
 - Lifestyle creep: why raises don't make people rich
