@@ -1,0 +1,182 @@
+{
+ "slug": "22-gold-vs-stocks",
+ "title": "Gold Beat Cash. It Didn't Beat Stocks. 🥇 #shorts",
+ "description": "Gold jumped about 66% in 2025, its best year since 1979. But over 1928-2025, $100 grew to about $2,600 in cash (T-bills), $21,000 in gold and over $1 million in the S&P 500 with dividends. Roughly 3.4%, 5.6% and 10% a year; inflation averaged about 3%. Education only, not financial advice.\nSource: Aswath Damodaran, NYU Stern, \"Historical Returns on Stocks, Bonds and Bills\" (updated Jan 2026); Ben Carlson, A Wealth of Common Sense, \"Historical Returns For Stocks, Bonds, Cash, Housing & Gold (2025)\" (Jan 2026); World Gold Council, Gold Market Commentary (Dec 2025).",
+ "tags": [
+  "gold vs stocks",
+  "gold",
+  "investing",
+  "compound interest",
+  "stock market history",
+  "inflation",
+  "money facts",
+  "personal finance"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "Gold just had its best year since nineteen seventy-nine. So is gold the best investment ever?",
+  "In twenty twenty-five, gold jumped about sixty-six percent.",
+  "But zoom out. Put one hundred dollars away in nineteen twenty-eight.",
+  "In cash, it grows to about two thousand six hundred dollars. Barely ahead of inflation.",
+  "In gold, about twenty-one thousand. Gold crushed cash.",
+  "Now stocks.",
+  "The same hundred dollars in the S and P five hundred grew to over one million.",
+  "Gold protects money. Businesses grow it.",
+  "One great year is a headline. Ninety-eight years is the lesson."
+ ],
+ "captions": {
+  "green": [
+   "grows",
+   "grow",
+   "protects",
+   "million",
+   "stocks",
+   "lesson",
+   "businesses",
+   "crushed"
+  ],
+  "gold": [
+   "gold",
+   "gold,",
+   "investment",
+   "jumped",
+   "headline",
+   "years"
+  ],
+  "red": [
+   "barely",
+   "inflation",
+   "ever?"
+  ],
+  "fix": [
+   "S P=S&P"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "Gold",
+   "img": "gold-bars",
+   "alt": "Stacked gold bars",
+   "kicker": "Gold just had a record year",
+   "headline": "Best investment\n[y]ever?[/y]",
+   "stamp": {
+    "text": "Best since 1979",
+    "color": "y",
+    "cue": "since"
+   },
+   "dark": true
+  },
+  {
+   "type": "bignum",
+   "cue": "In",
+   "fill": "gold-bars",
+   "kicker": "Gold in [y]2025[/y]",
+   "from": 0,
+   "to": 66,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": "%",
+   "land": "jumped",
+   "label": "in a [y]single year[/y]",
+   "source": "Source: NYU Stern (Damodaran); World Gold Council"
+  },
+  {
+   "type": "card",
+   "cue": "But",
+   "img": "franklin-100",
+   "alt": "A US hundred dollar bill",
+   "kicker": "Zoom out: back to [y]1928[/y]",
+   "headline": "Put away\n[g]$100[/g]"
+  },
+  {
+   "type": "paper",
+   "cue": "cash",
+   "fill": "office-worker",
+   "title": "$100 IN CASH, 1928 TO 2025",
+   "rows": [
+    [
+     "Grew to",
+     "~$2,600"
+    ],
+    [
+     "Per year",
+     "~3.4%"
+    ],
+    [
+     "Inflation per year",
+     "~3.0%"
+    ]
+   ],
+   "minus": [
+    2
+   ],
+   "stamp": {
+    "text": "Barely ahead",
+    "color": "y",
+    "cue": "barely"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "gold",
+   "img": "gold-piggy",
+   "alt": "A golden piggy bank",
+   "kicker": "$100 in gold, 1928 to 2025",
+   "counter": {
+    "from": 0,
+    "to": 21,
+    "prefix": "$",
+    "suffix": "K",
+    "cue": "about",
+    "color": "y"
+   },
+   "stamp": {
+    "text": "Crushed cash",
+    "color": "g",
+    "cue": "crushed"
+   },
+   "dark": true
+  },
+  {
+   "type": "title",
+   "cue": "now",
+   "img": "nyse-flags",
+   "alt": "The New York Stock Exchange with flags",
+   "word": "Stocks?",
+   "color": "g",
+   "size": 320
+  },
+  {
+   "type": "bignum",
+   "cue": "The",
+   "fill": "vault",
+   "kicker": "Same $100 in the [y]S&P 500[/y]",
+   "from": 0,
+   "to": 1.1,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "land": "million",
+   "label": "with dividends, [y]1928-2025[/y]",
+   "source": "Source: Aswath Damodaran, NYU Stern"
+  },
+  {
+   "type": "chart",
+   "cue": "protects",
+   "fill": "screens",
+   "kicker": "Gold protects. Businesses grow.",
+   "up": "STOCKS",
+   "flat": "GOLD"
+  },
+  {
+   "type": "photo",
+   "cue": "One",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "One great year = a headline",
+   "headline": "[y]98 years[/y]\n= the lesson.",
+   "dark": true
+  }
+ ]
+}
