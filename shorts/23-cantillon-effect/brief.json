@@ -1,0 +1,174 @@
+{
+ "slug": "23-cantillon-effect",
+ "title": "New Money Makes the First People Rich 🖨️ #shorts",
+ "description": "The Cantillon effect: new money doesn't reach everyone at once, so whoever gets it first can spend before prices rise. Richard Cantillon saw it up close in John Law's Mississippi Bubble, where shares went from about 500 to 10,000 livres in 1719 and were back near 500 by 1721. Economists still debate how big the effect is today. Education only, not financial advice.\nSource: Jon Moen, \"John Law and the Mississippi Bubble: 1718-1720\", Mississippi History Now (MDAH); Wikipedia, \"John Law (economist)\" and \"Richard Cantillon\"; Mises Institute, \"Cantillon Effects: Why Inflation Helps Some and Hurts Others\"; Richard Cantillon, \"Essai sur la nature du commerce en général\" (1755).",
+ "tags": [
+  "cantillon effect",
+  "inflation",
+  "money printing",
+  "mississippi bubble",
+  "john law",
+  "economics explained",
+  "money facts",
+  "personal finance"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "When new money gets printed, the people who get it first get richer.",
+  "It's called the Cantillon effect.",
+  "In seventeen nineteen, France let a Scotsman named John Law print paper money like crazy.",
+  "Shares of his Mississippi Company jumped from five hundred livres to ten thousand.",
+  "A banker named Richard Cantillon got in early, and got out before the crash.",
+  "By seventeen twenty-one, the shares were back to five hundred.",
+  "Cantillon noticed something. New money doesn't reach everyone at once.",
+  "Whoever is closest spends it before prices rise. By the time it reaches your paycheck, prices already went up.",
+  "So when money gets printed, ask one question. Who gets it first?"
+ ],
+ "captions": {
+  "green": [
+   "richer",
+   "early,",
+   "early",
+   "first",
+   "first?"
+  ],
+  "gold": [
+   "cantillon",
+   "printed,",
+   "printed",
+   "money",
+   "shares",
+   "jumped",
+   "paycheck,",
+   "paycheck"
+  ],
+  "red": [
+   "crazy",
+   "crash",
+   "crash.",
+   "prices",
+   "back"
+  ],
+  "fix": [
+   "cantalan=Cantillon",
+   "cantilan=Cantillon",
+   "cantalin=Cantillon",
+   "livers=livres",
+   "printpaper=print paper",
+   "led=let"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "When",
+   "img": "cash-stacks",
+   "alt": "Stacks of dollar bills",
+   "kicker": "When new money gets printed",
+   "headline": "Who gets it\n[y]first?[/y]",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "It's",
+   "img": "press",
+   "alt": "An old banknote printing press",
+   "kicker": "It has a name",
+   "headline": "The [y]Cantillon[/y]\neffect"
+  },
+  {
+   "type": "photo",
+   "cue": "In",
+   "img": "john-law",
+   "alt": "Engraved portrait of John Law, 1720",
+   "kicker": "France, [y]1719[/y]",
+   "headline": "Print paper money\nlike [r]crazy[/r]",
+   "stamp": {
+    "text": "John Law",
+    "color": "y",
+    "cue": "Law"
+   },
+   "dark": true
+  },
+  {
+   "type": "bignum",
+   "cue": "Shares",
+   "fill": "certificate",
+   "kicker": "From [y]500[/y] livres a share",
+   "from": 0,
+   "to": 10,
+   "decimals": 0,
+   "land": "10,000.",
+   "label": "[y]livres[/y] per share by Dec 1719",
+   "source": "Source: Mississippi History Now (MDAH); Wikipedia",
+   "suffix": "K"
+  },
+  {
+   "type": "photo",
+   "cue": "A",
+   "img": "quincampoix",
+   "alt": "1720 engraving of crowds trading shares on Rue Quincampoix",
+   "kicker": "Banker Richard Cantillon",
+   "headline": "In [g]early.[/g]\nOut before\nthe [r]crash.[/r]",
+   "dark": true
+  },
+  {
+   "type": "paper",
+   "cue": "By",
+   "fill": "stacks",
+   "title": "MISSISSIPPI COMPANY SHARES",
+   "rows": [
+    [
+     "Early 1719",
+     "500 livres"
+    ],
+    [
+     "Dec 1719",
+     "~10,000 livres"
+    ],
+    [
+     "Sept 1721",
+     "500 livres"
+    ]
+   ],
+   "minus": [
+    2
+   ],
+   "stamp": {
+    "text": "Back to start",
+    "color": "r",
+    "cue": "back"
+   }
+  },
+  {
+   "type": "chart",
+   "cue": "Cantalin",
+   "fill": "screens",
+   "kicker": "New money spreads slowly",
+   "up": "FIRST IN LINE",
+   "flat": "YOUR PAYCHECK"
+  },
+  {
+   "type": "card",
+   "cue": "Whoever",
+   "img": "prices",
+   "alt": "Fruit and vegetables with price tags",
+   "kicker": "Closest to the money spends first",
+   "headline": "Your paycheck\narrives [r]last[/r]",
+   "stamp": {
+    "text": "Prices already up",
+    "color": "r",
+    "cue": "already"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "So",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "When money gets printed, ask:",
+   "headline": "Who gets it\n[y]first?[/y]",
+   "dark": true
+  }
+ ]
+}
