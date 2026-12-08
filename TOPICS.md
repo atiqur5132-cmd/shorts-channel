@@ -27,6 +27,8 @@
 - 20 | 2026-11-30 | Market timing: even the worst timer beat waiting in cash (Schwab study) | shorts/20-market-timing (waiting for owner OK)
 - 21 | 2026-12-01 | "70% of lottery winners go broke" is a myth (NEFE, Florida study) | shorts/21-lottery-myth (waiting for owner OK)
 - 22 | 2026-12-05 | Gold beat cash but not stocks (1928-2025, NYU Damodaran data) | shorts/22-gold-vs-stocks (waiting for owner OK)
+- 23 | 2026-12-06 | The Cantillon effect: who gets new money first | shorts/23-cantillon-effect (waiting for owner OK)
+- 24 | 2026-12-08 | Swiss bank secrecy: 1934 law, UBS 2009, automatic data exchange 2018 | shorts/24-swiss-secrecy (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - How credit cards make money from people who "never pay interest" (interchange fees)
@@ -36,7 +38,5 @@
 - Why your paycheck feels smaller every year (bracket creep vs inflation)
 - Why "rich dad" buys assets and "poor dad" buys liabilities (assets vs liabilities)
 - The richest family in history: Rothschild myths vs facts
-- Why Switzerland's banks are famous (bank secrecy, then and now)
 - Swiss watch, not a Rolex: luxury brand markups
-- The "Cantillon effect": who gets new money first
 - Lifestyle creep: why raises don't make people rich
