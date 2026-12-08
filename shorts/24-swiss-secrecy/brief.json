@@ -1,0 +1,165 @@
+{
+ "slug": "24-swiss-secrecy",
+ "title": "Swiss Bank Secrecy Is (Mostly) Dead 🤫 #shorts",
+ "description": "From 1934, revealing a client's account was a crime for Swiss bankers. In 2009 UBS paid $780 million to the U.S. and Switzerland handed over details on about 4,450 accounts. Since 2018 Swiss banks automatically share account data with partner countries' tax offices. Education only, not financial advice.\nSource: U.S. Department of Justice press release, Feb 18 2009 (UBS deferred prosecution, $780M); PBS NewsHour and Swissinfo, Aug 2009 (about 4,450 accounts); Swissinfo and Fortune, 2018 (first automatic exchange of information); Wikipedia, \"Federal Act on Banks and Savings Banks\" (1934, Article 47).",
+ "tags": [
+  "swiss bank account",
+  "swiss bank secrecy",
+  "ubs",
+  "tax evasion",
+  "switzerland",
+  "money history",
+  "money facts",
+  "personal finance"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "For over eighty years, a Swiss banker could go to jail just for talking.",
+  "In nineteen thirty-four, Switzerland made revealing a client's account a crime.",
+  "So rich people from everywhere parked their money there.",
+  "Then in two thousand nine, America caught UBS helping Americans dodge taxes.",
+  "The fine? Seven hundred eighty million dollars. Plus details on about four thousand four hundred fifty accounts.",
+  "Since two thousand eighteen, Swiss banks share account data with foreign tax offices, automatically, every year.",
+  "So the secret Swiss account? For foreigners, it's mostly over.",
+  "Lesson: money can't really hide anymore."
+ ],
+ "captions": {
+  "green": [
+   "automatically",
+   "lesson,",
+   "lesson"
+  ],
+  "gold": [
+   "swiss",
+   "switzerland",
+   "ubs",
+   "million,",
+   "$780",
+   "4,450",
+   "money",
+   "account",
+   "account,",
+   "accounts."
+  ],
+  "red": [
+   "jail",
+   "crime,",
+   "crime",
+   "secret",
+   "dodge",
+   "taxes.",
+   "fine,",
+   "over."
+  ],
+  "fix": [
+   "swan=Swiss banks"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "For",
+   "img": "zurich-flag",
+   "alt": "A Swiss flag over a street in Zurich",
+   "kicker": "For over [y]80[/y] years",
+   "headline": "Talk = [r]jail.[/r]",
+   "hsize": 260,
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "In",
+   "img": "vault",
+   "alt": "A bank vault door",
+   "kicker": "Switzerland, [y]1934[/y]",
+   "headline": "Revealing a client\nis a [r]crime[/r]",
+   "stamp": {
+    "text": "Banking Act",
+    "color": "y",
+    "cue": "crime"
+   }
+  },
+  {
+   "type": "title",
+   "cue": "so",
+   "img": "boxes",
+   "alt": "Rows of safe deposit boxes",
+   "word": "Shhh...",
+   "color": "y",
+   "size": 340
+  },
+  {
+   "type": "card",
+   "cue": "Then",
+   "img": "ubs-hq",
+   "alt": "UBS headquarters in Zurich",
+   "kicker": "[y]2009[/y]: the U.S. catches UBS",
+   "headline": "Helping clients\ndodge [r]taxes[/r]",
+   "stamp": {
+    "text": "Caught",
+    "color": "r",
+    "cue": "caught"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "fine",
+   "fill": "gold-bars",
+   "kicker": "The fine",
+   "from": 0,
+   "to": 780,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "M",
+   "land": "million,",
+   "label": "+ details on [y]~4,450[/y] accounts",
+   "source": "Source: U.S. Justice Dept (2009); PBS, Swissinfo"
+  },
+  {
+   "type": "paper",
+   "cue": "Since",
+   "fill": "office-worker",
+   "title": "SWISS BANK SECRECY",
+   "rows": [
+    [
+     "1934",
+     "Secrecy becomes law"
+    ],
+    [
+     "2009",
+     "UBS pays $780M"
+    ],
+    [
+     "2017",
+     "Banks start collecting data"
+    ],
+    [
+     "2018",
+     "First auto data exchange"
+    ]
+   ],
+   "stamp": {
+    "text": "Every year",
+    "color": "g",
+    "cue": "automatically"
+   }
+  },
+  {
+   "type": "card",
+   "cue": "So",
+   "img": "swiss-flag",
+   "alt": "A Swiss flag outside a building",
+   "kicker": "The secret Swiss account?",
+   "headline": "For foreigners:\nmostly [r]over.[/r]"
+  },
+  {
+   "type": "photo",
+   "cue": "Lesson",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "The lesson",
+   "headline": "Money can't\n[y]hide[/y] anymore.",
+   "dark": true
+  }
+ ]
+}
