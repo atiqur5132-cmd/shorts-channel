@@ -1,0 +1,180 @@
+{
+ "slug": "25-luxury-margin",
+ "title": "Hermès Earns 10x More Per Sale Than Walmart 👜 #shorts",
+ "description": "In 2024 Hermès sold €15.2 billion and kept €6.2 billion as operating profit: 40.5 cents from every euro. Walmart, the world's biggest retailer, kept about 4.3 cents per dollar (FY2025). Two ways to win: volume vs pricing power. Education only, not financial advice.\nSource: Hermès 2024 full-year results (Feb 14 2025) via FashionUnited and Euronews; Walmart FY2025 results (Feb 20 2025) via Walmart/Business Wire, Quartz and Food Business News ($29.3B operating income on $681B revenue).",
+ "tags": [
+  "hermes",
+  "walmart",
+  "profit margin",
+  "luxury brands",
+  "pricing power",
+  "business explained",
+  "money facts",
+  "how companies make money"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "Hermès makes almost ten times more profit per sale than Walmart.",
+  "In twenty twenty-four, Hermès sold fifteen point two billion euros of bags, scarves and more.",
+  "Its operating profit? Six point two billion.",
+  "That's forty point five cents of profit from every euro you spend.",
+  "Walmart, the world's biggest retailer, keeps about four cents from every dollar.",
+  "Both sell things. Totally different game.",
+  "Walmart wins by selling a mountain of stuff, cheap. Hermès wins by selling less, and making it feel rare.",
+  "Lesson: the real money isn't in the product. It's in pricing power."
+ ],
+ "captions": {
+  "green": [
+   "pricing",
+   "power.",
+   "rare.",
+   "lesson,",
+   "lesson"
+  ],
+  "gold": [
+   "hermès",
+   "herms",
+   "walmart",
+   "walmart.",
+   "walmart,",
+   "billion",
+   "billion.",
+   "15.2",
+   "6.2",
+   "40.5",
+   "euros",
+   "euro"
+  ],
+  "red": [
+   "cheap.",
+   "four",
+   "less"
+  ],
+  "fix": [
+   "herms=Hermès"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "Herms",
+   "img": "bags-shelf",
+   "alt": "Luxury handbags on shelves",
+   "kicker": "Hermès vs Walmart",
+   "headline": "Almost [y]10x[/y] profit\nper sale",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "In",
+   "img": "boutique",
+   "alt": "Handbags in a boutique",
+   "kicker": "Hermès sales, [y]2024[/y]",
+   "counter": {
+    "from": 0,
+    "to": 15.2,
+    "decimals": 1,
+    "prefix": "€",
+    "suffix": "B",
+    "cue": "billion",
+    "color": "y"
+   },
+   "stamp": {
+    "text": "Bags & scarves",
+    "color": "y",
+    "cue": "bags"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "Its",
+   "fill": "gold-bars",
+   "kicker": "Operating profit",
+   "from": 0,
+   "to": 6.2,
+   "decimals": 1,
+   "prefix": "€",
+   "suffix": "B",
+   "land": "billion.",
+   "label": "out of [y]€15.2B[/y] in sales",
+   "source": "Source: Hermès 2024 results (FashionUnited, Euronews)"
+  },
+  {
+   "type": "title",
+   "cue": "That's",
+   "img": "bags-shelf",
+   "alt": "Luxury handbags on shelves",
+   "word": "40.5¢",
+   "color": "g",
+   "size": 300
+  },
+  {
+   "type": "card",
+   "cue": "Walmart",
+   "img": "walmart-front",
+   "alt": "A Walmart store entrance",
+   "kicker": "Walmart keeps about",
+   "headline": "[r]4¢[/r] per\ndollar",
+   "hsize": 210
+  },
+  {
+   "type": "paper",
+   "cue": "Both",
+   "fill": "office-worker",
+   "title": "PROFIT PER €1 / $1 OF SALES",
+   "rows": [
+    [
+     "Hermès (2024)",
+     "40.5¢"
+    ],
+    [
+     "Walmart (FY2025)",
+     "4.3¢"
+    ],
+    [
+     "Difference",
+     "~9.4x"
+    ]
+   ],
+   "minus": [
+    1
+   ],
+   "stamp": {
+    "text": "Different game",
+    "color": "y",
+    "cue": "different"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "Walmart",
+   "img": "walmart-sign",
+   "alt": "A Walmart sign over a store entrance",
+   "kicker": "Walmart's way",
+   "headline": "Sell [y]a mountain[/y],\ncheap.",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Herms",
+   "img": "bags-row",
+   "alt": "Luxury handbags in a row",
+   "kicker": "Hermès's way",
+   "headline": "Sell less.\nMake it [y]rare.[/y]",
+   "stamp": {
+    "text": "Pricing power",
+    "color": "g",
+    "cue": "rare"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "Lesson",
+   "img": "sunrise",
+   "alt": "The sun rising over the sea",
+   "kicker": "The real money isn't in the product",
+   "headline": "It's [g]pricing\npower.[/g]",
+   "dark": true
+  }
+ ]
+}
