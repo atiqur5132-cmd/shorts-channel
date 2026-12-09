@@ -29,6 +29,7 @@
 - 22 | 2026-12-05 | Gold beat cash but not stocks (1928-2025, NYU Damodaran data) | shorts/22-gold-vs-stocks (waiting for owner OK)
 - 23 | 2026-12-06 | The Cantillon effect: who gets new money first | shorts/23-cantillon-effect (waiting for owner OK)
 - 24 | 2026-12-08 | Swiss bank secrecy: 1934 law, UBS 2009, automatic data exchange 2018 | shorts/24-swiss-secrecy (waiting for owner OK)
+- 25 | 2026-12-09 | Hermès vs Walmart: 40.5% vs 4.3% operating margin (pricing power) | shorts/25-luxury-margin (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - How credit cards make money from people who "never pay interest" (interchange fees)
@@ -38,5 +39,4 @@
 - Why your paycheck feels smaller every year (bracket creep vs inflation)
 - Why "rich dad" buys assets and "poor dad" buys liabilities (assets vs liabilities)
 - The richest family in history: Rothschild myths vs facts
-- Swiss watch, not a Rolex: luxury brand markups
 - Lifestyle creep: why raises don't make people rich
