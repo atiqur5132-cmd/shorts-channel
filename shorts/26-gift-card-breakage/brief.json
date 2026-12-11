@@ -1,0 +1,168 @@
+{
+ "slug": "26-gift-card-breakage",
+ "title": "Unused Gift Cards Are Free Money… For Stores 🎁 #shorts",
+ "description": "43% of Americans have at least one unused gift card, worth $244 on average (about $27 billion nationwide), and 1 in 5 has let a card expire. Companies call the money nobody spends \"breakage\": Starbucks booked $222 million of it in fiscal 2025. Education only, not financial advice.\nSource: Bankrate/YouGov gift card survey (Aug 2024; reported by Quartz and CPA Practice Advisor); Starbucks Form 10-K for fiscal 2025 (breakage $200.4M + $22.0M; $1,751.7M stored value card and loyalty balance at Sept 28, 2025), also reported by edgar.tools.",
+ "tags": [
+  "gift cards",
+  "breakage",
+  "starbucks",
+  "money facts",
+  "personal finance",
+  "how companies make money",
+  "christmas gifts",
+  "save money",
+  "business explained"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "The best gift you can give a store? A gift card nobody uses.",
+  "Forty-three percent of Americans have at least one unused gift card.",
+  "The average? Two hundred forty-four dollars.",
+  "Nationwide, that's about twenty-seven billion dollars sitting in drawers.",
+  "Companies have a name for it. Breakage.",
+  "Starbucks holds about one point seven five billion dollars on its cards and rewards.",
+  "And every year it books over two hundred million dollars from money nobody will ever spend.",
+  "One in five Americans has let a gift card expire.",
+  "So check your drawer tonight. That card is cash, not a souvenir."
+ ],
+ "captions": {
+  "green": [
+   "cash,",
+   "cash",
+   "tonight.",
+   "check"
+  ],
+  "gold": [
+   "starbucks",
+   "breakage.",
+   "breakage",
+   "billion",
+   "million",
+   "$244.",
+   "$27",
+   "$1.75",
+   "$200",
+   "americans",
+   "drawers."
+  ],
+  "red": [
+   "nobody",
+   "expire.",
+   "never",
+   "ever"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "Best",
+   "img": "giftcard-rack",
+   "alt": "A rack of gift cards in a store",
+   "kicker": "The best gift for a store?",
+   "headline": "A card [r]nobody[/r]\nuses.",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Forty",
+   "img": "credit-cards",
+   "alt": "Plastic cards fanned out",
+   "kicker": "Americans with an unused gift card",
+   "counter": {
+    "from": 0,
+    "to": 43,
+    "decimals": 0,
+    "suffix": "%",
+    "cue": "percent",
+    "color": "y"
+   },
+   "stamp": {
+    "text": "Avg. $244",
+    "color": "y",
+    "cue": "average"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "Nationwide",
+   "fill": "vault",
+   "kicker": "Unused gift cards, USA",
+   "from": 0,
+   "to": 27,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "B",
+   "land": "billion",
+   "label": "sitting in [y]drawers[/y]",
+   "source": "Source: Bankrate/YouGov survey, 2024"
+  },
+  {
+   "type": "title",
+   "cue": "Companies",
+   "img": "gold-bars",
+   "alt": "Stacked gold bars",
+   "word": "Breakage",
+   "color": "y",
+   "size": 220
+  },
+  {
+   "type": "photo",
+   "cue": "Starbucks",
+   "img": "starbucks",
+   "alt": "A Starbucks store front",
+   "kicker": "Starbucks holds on cards & rewards",
+   "counter": {
+    "from": 0,
+    "to": 1.75,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "B",
+    "cue": "billion",
+    "color": "y"
+   },
+   "dark": true
+  },
+  {
+   "type": "paper",
+   "cue": "every",
+   "fill": "office-worker",
+   "title": "STARBUCKS BREAKAGE (10-K)",
+   "rows": [
+    [
+     "FY2023",
+     "$215M"
+    ],
+    [
+     "FY2024",
+     "$208M"
+    ],
+    [
+     "FY2025",
+     "$222M"
+    ]
+   ],
+   "stamp": {
+    "text": "Never spent",
+    "color": "r",
+    "cue": "nobody"
+   }
+  },
+  {
+   "type": "card",
+   "cue": "One",
+   "img": "register",
+   "alt": "A cash register",
+   "kicker": "Let a gift card expire",
+   "headline": "[r]1 in 5[/r]\nAmericans"
+  },
+  {
+   "type": "photo",
+   "cue": "So",
+   "img": "cash-stacks",
+   "alt": "Stacks of dollar bills",
+   "kicker": "Check your drawer tonight",
+   "headline": "That card is\n[g]cash.[/g]",
+   "dark": true
+  }
+ ]
+}
