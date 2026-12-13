@@ -1,0 +1,176 @@
+{
+ "slug": "27-mortgage-shopping",
+ "title": "The First Mortgage Offer Can Cost You $24,000 🏠 #shorts",
+ "description": "Nearly half of home buyers don't shop around for a mortgage, but lenders can quote the same borrower different rates on the same day. Just 0.25% on a $400,000, 30-year loan (7.00% vs 6.75%) is about $67 a month, or roughly $24,000 over the life of the loan. Freddie Mac found that in 2022, two rate quotes could have saved up to $600 a year and four or more over $1,200 a year. Education only, not financial advice.\nSource: CFPB, \"Nearly half of mortgage borrowers don't shop around\" (consumerfinance.gov) and HousingWire; Freddie Mac Research Insight, \"When Rates Are Higher, Borrowers Who Shop Around Save More\" (Feb 2023), also reported by Money.com and Inman; payment math: standard amortization formula, cross-checked with Calculated Money's quarter-point calculator.",
+ "tags": [
+  "mortgage",
+  "mortgage rates",
+  "home buying",
+  "first time home buyer",
+  "money facts",
+  "personal finance",
+  "save money",
+  "freddie mac",
+  "interest rates"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "Saying yes to your first mortgage offer can cost you twenty-four thousand dollars.",
+  "Nearly half of home buyers never shop around.",
+  "But lenders can quote different rates to the same person, on the same day.",
+  "Just a quarter of a percent on a four hundred thousand dollar loan is about sixty-seven dollars a month.",
+  "Over thirty years, that's around twenty-four thousand dollars.",
+  "Freddie Mac found two quotes could save up to six hundred dollars a year.",
+  "Four or more? Over twelve hundred.",
+  "So before you sign, compare at least three offers. The first quote is just the opening bid."
+ ],
+ "captions": {
+  "green": [
+   "compare",
+   "save",
+   "three",
+   "offers."
+  ],
+  "gold": [
+   "mortgage",
+   "lenders",
+   "quarter",
+   "freddie",
+   "mac",
+   "thousand",
+   "dollars",
+   "hundred",
+   "quotes",
+   "percent"
+  ],
+  "red": [
+   "never",
+   "first",
+   "cost",
+   "same",
+   "sign,"
+  ],
+  "fix": [
+   "Freddy=Freddie",
+   "Mack=Mac"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "Saying",
+   "img": "porch-house",
+   "alt": "A house with a wraparound porch",
+   "kicker": "Saying yes to the first mortgage offer?",
+   "headline": "It can cost\n[r]$24,000.[/r]",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Nearly",
+   "img": "keys",
+   "alt": "Old house keys",
+   "kicker": "Home buyers who never shop around",
+   "headline": "Nearly [r]half[/r]",
+   "hsize": 200
+  },
+  {
+   "type": "title",
+   "cue": "But",
+   "img": "skyline-night",
+   "alt": "Office towers at night",
+   "word": "Same day.",
+   "color": "y",
+   "size": 260
+  },
+  {
+   "type": "paper",
+   "cue": "Just",
+   "fill": "calculator",
+   "title": "$400,000 LOAN, 30 YEARS",
+   "rows": [
+    [
+     "Offer A",
+     "6.75%"
+    ],
+    [
+     "Offer B",
+     "7.00%"
+    ],
+    [
+     "Extra per month",
+     "~$67"
+    ]
+   ],
+   "minus": [
+    2
+   ],
+   "stamp": {
+    "text": "Just 0.25%",
+    "color": "y",
+    "cue": "month"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "Over",
+   "fill": "gold-bars",
+   "kicker": "Over [y]30 years[/y]",
+   "from": 0,
+   "to": 24,
+   "decimals": 0,
+   "prefix": "$",
+   "land": "around",
+   "label": "for [r]one[/r] quarter point",
+   "source": "Source: standard mortgage math",
+   "suffix": "K"
+  },
+  {
+   "type": "photo",
+   "cue": "Freddy",
+   "img": "red-house",
+   "alt": "A red brick house",
+   "kicker": "Freddie Mac: 2 quotes saved up to",
+   "counter": {
+    "from": 0,
+    "to": 600,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "/yr",
+    "cue": "save",
+    "color": "g"
+   },
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Four",
+   "img": "signing",
+   "alt": "A hand signing a contract",
+   "kicker": "4 or more quotes",
+   "counter": {
+    "from": 0,
+    "to": 1200,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "+",
+    "cue": "more",
+    "color": "g"
+   },
+   "stamp": {
+    "text": "Per year",
+    "color": "y",
+    "cue": "over"
+   }
+  },
+  {
+   "type": "photo",
+   "cue": "So",
+   "img": "blue-house",
+   "alt": "A blue house on a quiet street",
+   "kicker": "Before you sign",
+   "headline": "Compare\n[g]3 offers.[/g]",
+   "dark": true
+  }
+ ]
+}
