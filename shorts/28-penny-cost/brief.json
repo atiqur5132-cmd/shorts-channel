@@ -1,0 +1,177 @@
+{
+ "slug": "28-penny-cost",
+ "title": "America Paid Almost 4 Cents to Make 1 Cent 🪙 #shorts",
+ "description": "In fiscal year 2024 each U.S. penny cost 3.69 cents to make and distribute, and each nickel cost 13.78 cents. On November 12, 2025 the U.S. Mint struck its final circulating penny after 232 years; Treasury expects to save about $56 million a year. Pennies are still legal tender. Education only, not financial advice.\nSource: U.S. Mint Annual Report FY2024, via Coin World and NBC News (unit costs); U.S. Mint press release and NPR, Nov 2025 (final strike, 232 years); U.S. Treasury penny FAQ and WLOS/Benzinga (about $56M a year saved).",
+ "tags": [
+  "penny",
+  "us mint",
+  "money facts",
+  "coins",
+  "economics",
+  "penny production",
+  "nickel",
+  "personal finance",
+  "treasury"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "America spent almost four cents to make one cent.",
+  "In twenty twenty-four, every penny cost three point six nine cents to make and ship.",
+  "The nickel was even worse. Thirteen point seven eight cents for a five cent coin.",
+  "So the government was losing money on its own money.",
+  "Then, in November twenty twenty-five, the Mint struck its final circulating penny, after two hundred thirty-two years.",
+  "The Treasury expects to save about fifty-six million dollars a year.",
+  "Your old pennies still count. They're legal tender.",
+  "Lesson: always check what something costs, not just what it says on the label."
+ ],
+ "captions": {
+  "green": [
+   "save",
+   "check",
+   "count.",
+   "legal",
+   "tender."
+  ],
+  "gold": [
+   "penny",
+   "pennies",
+   "nickel",
+   "cents",
+   "cent.",
+   "mint",
+   "treasury",
+   "million",
+   "dollars",
+   "years."
+  ],
+  "red": [
+   "losing",
+   "worse,",
+   "final",
+   "label."
+  ],
+  "fix": [
+   "Their=They're"
+  ]
+ },
+ "shots": [
+  {
+   "type": "photo",
+   "cue": "America",
+   "img": "pennies",
+   "alt": "A pile of pennies",
+   "kicker": "America spent almost",
+   "headline": "[r]4¢[/r] to make\n[y]1¢[/y]",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "In",
+   "img": "one-cent",
+   "alt": "A Lincoln one cent coin",
+   "kicker": "2024: the cost of one penny",
+   "counter": {
+    "from": 0,
+    "to": 3.69,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": "¢",
+    "cue": "cost",
+    "color": "r"
+   }
+  },
+  {
+   "type": "paper",
+   "cue": "The",
+   "fill": "calculator",
+   "title": "COST TO MAKE (2024)",
+   "rows": [
+    [
+     "Penny (worth 1¢)",
+     "3.69¢"
+    ],
+    [
+     "Nickel (worth 5¢)",
+     "13.78¢"
+    ]
+   ],
+   "minus": [
+    1
+   ],
+   "stamp": {
+    "text": "Even worse",
+    "color": "r",
+    "cue": "worse"
+   }
+  },
+  {
+   "type": "title",
+   "cue": "So",
+   "img": "skyline-night",
+   "alt": "Office towers at night",
+   "word": "Losing.",
+   "color": "r",
+   "size": 330
+  },
+  {
+   "type": "card",
+   "cue": "Then",
+   "img": "cent-1831",
+   "alt": "An 1831 one cent coin",
+   "kicker": "Nov 2025: the last penny",
+   "headline": "After [y]232[/y]\nyears",
+   "stamp": {
+    "text": "The end",
+    "color": "r",
+    "cue": "final"
+   }
+  },
+  {
+   "type": "bignum",
+   "cue": "treasury",
+   "fill": "gold-bars",
+   "kicker": "Treasury expects to save",
+   "from": 0,
+   "to": 56,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "M",
+   "land": "million",
+   "label": "every [g]year[/g]",
+   "source": "Source: U.S. Treasury"
+  },
+  {
+   "type": "photo",
+   "cue": "Your",
+   "img": "pennies-dark",
+   "alt": "A pile of old pennies",
+   "kicker": "Your old pennies?",
+   "headline": "Still\n[g]legal tender.[/g]",
+   "dark": true
+  },
+  {
+   "type": "paper",
+   "cue": "Lesson",
+   "fill": "press",
+   "title": "LESSON: CHECK THE REAL COST",
+   "rows": [
+    [
+     "Says on the label",
+     "1¢"
+    ],
+    [
+     "Real cost to make",
+     "3.69¢"
+    ]
+   ],
+   "minus": [
+    1
+   ],
+   "stamp": {
+    "text": "Check the cost",
+    "color": "g",
+    "cue": "check"
+   }
+  }
+ ]
+}
