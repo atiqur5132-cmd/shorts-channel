@@ -32,6 +32,7 @@
 - 25 | 2026-12-09 | Hermès vs Walmart: 40.5% vs 4.3% operating margin (pricing power) | shorts/25-luxury-margin (waiting for owner OK)
 - 26 | 2026-12-11 | Gift card breakage: $27B unused, Starbucks books $222M a year | shorts/26-gift-card-breakage (waiting for owner OK)
 - 27 | 2026-12-13 | Shop around for a mortgage: 0.25% = ~$24K on $400K (CFPB, Freddie Mac) | shorts/27-mortgage-shopping (waiting for owner OK)
+- 28 | 2026-12-15 | The penny cost 3.69 cents to make; final penny struck Nov 2025 (US Mint, Treasury) | shorts/28-penny-cost (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - How credit cards make money from people who "never pay interest" (interchange fees)
