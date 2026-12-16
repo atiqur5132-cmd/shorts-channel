@@ -33,6 +33,7 @@
 - 26 | 2026-12-11 | Gift card breakage: $27B unused, Starbucks books $222M a year | shorts/26-gift-card-breakage (waiting for owner OK)
 - 27 | 2026-12-13 | Shop around for a mortgage: 0.25% = ~$24K on $400K (CFPB, Freddie Mac) | shorts/27-mortgage-shopping (waiting for owner OK)
 - 28 | 2026-12-15 | The penny cost 3.69 cents to make; final penny struck Nov 2025 (US Mint, Treasury) | shorts/28-penny-cost (waiting for owner OK)
+- 29 | 2026-12-16 | A 1% fund fee vs 0.25%: $179K vs $208K on $100K over 20 years (SEC Investor Bulletin) | shorts/29-fund-fees (waiting for owner OK)
 
 ## Backlog (verify every number before use)
 - How credit cards make money from people who "never pay interest" (interchange fees)
