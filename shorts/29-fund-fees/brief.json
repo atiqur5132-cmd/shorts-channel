@@ -1,0 +1,175 @@
+{
+ "slug": "29-fund-fees",
+ "title": "A Tiny 1% Fee Can Eat $29,000 of Your Money 😳 #shorts",
+ "description": "The SEC's example: $100,000 growing 4% a year for 20 years ends near $208,000 with a 0.25% yearly fee, but only about $179,000 with a 1% fee. Fees also cost you the growth that money would have earned. Education only, not financial advice.\nSource: U.S. SEC Investor Bulletin \"How Fees and Expenses Affect Your Investment Portfolio\" (Investor.gov, updated July 2025); figures re-checked with a compound-interest calculation (no fee: $100,000 x 1.04^20 = about $219,000).",
+ "tags": [
+  "expense ratio",
+  "investment fees",
+  "index funds",
+  "compound interest",
+  "personal finance",
+  "money facts",
+  "investing basics",
+  "mutual funds",
+  "sec"
+ ],
+ "music": "suspense.mp3",
+ "script": [
+  "A one percent fee sounds tiny. It can quietly eat almost thirty thousand dollars.",
+  "The SEC ran the math on one hundred thousand dollars, growing four percent a year, for twenty years.",
+  "With no fees, you'd end with about two hundred nineteen thousand.",
+  "With a quarter percent fee, about two hundred eight thousand.",
+  "With a one percent fee, just one hundred seventy-nine thousand.",
+  "Why so big? Every dollar the fee takes can never grow again.",
+  "And over a longer career, the gap gets even wider.",
+  "Lesson: before you invest, check the expense ratio. Small fee, big bill."
+ ],
+ "captions": {
+  "green": [
+   "grow",
+   "check",
+   "expense",
+   "ratio."
+  ],
+  "gold": [
+   "sec",
+   "math",
+   "dollars",
+   "thousand",
+   "thousand.",
+   "percent",
+   "years.",
+   "4%",
+   "20",
+   "$100000",
+   "$219000",
+   "$208000"
+  ],
+  "red": [
+   "fee",
+   "fees,",
+   "eat",
+   "never",
+   "wider.",
+   "bill.",
+   "1%",
+   "$30000",
+   "$179000"
+  ],
+  "fix": [
+   "$3000=$30,000",
+   "$28000=$208,000"
+  ]
+ },
+ "shots": [
+  {
+   "type": "card",
+   "cue": "A",
+   "img": "tap",
+   "alt": "A dripping tap",
+   "kicker": "A 1% fee sounds tiny",
+   "headline": "It can eat\n[r]$29,000[/r]"
+  },
+  {
+   "type": "paper",
+   "cue": "The",
+   "fill": "calculator",
+   "title": "THE SEC'S EXAMPLE",
+   "rows": [
+    [
+     "You invest",
+     "$100,000"
+    ],
+    [
+     "Growth",
+     "4% a year"
+    ],
+    [
+     "Time",
+     "20 years"
+    ]
+   ]
+  },
+  {
+   "type": "bignum",
+   "cue": "With",
+   "fill": "gold-bars",
+   "kicker": "With [g]no fees[/g]",
+   "from": 0,
+   "to": 219,
+   "decimals": 0,
+   "prefix": "$",
+   "suffix": "K",
+   "land": "about",
+   "label": "after 20 years",
+   "source": "Source: SEC / Investor.gov"
+  },
+  {
+   "type": "paper",
+   "cue": "quarter",
+   "fill": "money-pile",
+   "title": "AFTER 20 YEARS",
+   "rows": [
+    [
+     "No fee",
+     "$219K"
+    ],
+    [
+     "0.25% fee",
+     "$208K"
+    ],
+    [
+     "1% fee",
+     "$179K"
+    ]
+   ],
+   "minus": [
+    2
+   ],
+   "stamp": {
+    "text": "-$29,000",
+    "color": "r",
+    "cue": "just"
+   }
+  },
+  {
+   "type": "title",
+   "cue": "Why",
+   "img": "skyline-night",
+   "alt": "Office towers at night",
+   "word": "Why?",
+   "color": "y",
+   "size": 360
+  },
+  {
+   "type": "chart",
+   "cue": "Every",
+   "fill": "screens",
+   "kicker": "Fees can never grow back",
+   "up": "NO FEE",
+   "flat": "1% FEE"
+  },
+  {
+   "type": "photo",
+   "cue": "And",
+   "img": "hourglass",
+   "alt": "An hourglass on a wooden table",
+   "kicker": "Longer career?",
+   "headline": "Even [r]wider[/r]\ngap",
+   "dark": true
+  },
+  {
+   "type": "card",
+   "cue": "Lesson",
+   "img": "trading-laptop",
+   "alt": "A laptop with a stock chart",
+   "kicker": "Before you invest",
+   "headline": "Check the\n[g]expense ratio[/g]",
+   "stamp": {
+    "text": "Small fee, big bill",
+    "color": "r",
+    "cue": "Small"
+   }
+  }
+ ]
+}
